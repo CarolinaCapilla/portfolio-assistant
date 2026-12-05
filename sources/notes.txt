@@ -1,0 +1,46 @@
+Notes from Carolina about her own CV (read these together with the CV).
+
+Authorship at ICEF:
+- The CRM integration service (HubSpot and Salesforce) was designed and built by Carolina alone.
+- The MCP integration, the knowledge graph behind the platform's AI assistant and the AI content features were team projects that she worked on actively. She did not write the original MCP server.
+- The suggestions page that would use the knowledge graph and platform analytics is her design. It is not built.
+- The 7-agent AI-assisted development workflow is her own design, used for her own tickets.
+
+More detail on her ICEF work:
+- In the MCP integration at ICEF she delivered AI assistants that create draft trainings, safeguards that stop them overwriting work a person edited, and warnings before AI-built content is published.
+- She reviewed the ICEF knowledge graph end to end, tested it on a weekly schedule and checked the wording of its replies.
+- The AI content features she worked on at ICEF: keeping AI-generated content tied to its sources, human review of AI output before use, creating training material from uploaded files, and a file library that works with or without AI writing.
+- Her 7-agent development workflow is supported by an Obsidian knowledge base, persistent project memory and AI access to Jira and browser testing tools. She designs and runs agentic engineering workflows like this with Claude Code and MCP servers every day.
+
+More skills:
+- AI tooling she uses: Claude Code (custom skills, subagents, hooks, plugins), Claude Security, GitHub Copilot, the OpenAI SDK, the Anthropic API, and MCP servers for Jira, Confluence, Jam, Laravel Boost, HubSpot and Playwright.
+- Agentic engineering skills: multi-agent orchestration, subagent pipelines, human-in-the-loop workflows, context and memory management, prompt engineering and grounded generation.
+- What she has built with MCP: on her own, agents that use MCP in her Agentic AI course; at work, her parts of the MCP integration at ICEF (a team project she worked on actively), such as AI assistants that create draft trainings and safeguards against overwriting a person's edits.
+- Further backend and testing skills: authorisation and permissions, and test-driven development.
+- Frontend skills: Vue 3 (Composition API), Nuxt 3, Inertia, Pinia, TypeScript, JavaScript, Tailwind CSS, HTML5, CSS and accessibility (WCAG 2.2 AA, axe-core). At Lenox Park she also reduced initial bundle size with lazy loading, code splitting and tree-shaking.
+
+Experience in years:
+- Her 5+ years are in software engineering (Laravel, PHP, Vue). Her AI work started in 2025: the Agentic AI course from June 2025, then AI integrations at ICEF from December 2025.
+- As of December 2026 she has about a year and a half of AI work in total (since the course in June 2025), of which one year is professional AI work (at ICEF since December 2025). She does not have 5 years of AI experience.
+- Agent frameworks she has used, in course projects: OpenAI Agents SDK, CrewAI, LangGraph and AutoGen. At work she uses Claude Code and MCP.
+
+Experience she does not have yet:
+- She has no Kubernetes experience yet.
+- She has not run production cloud infrastructure. The only cloud service she has used in production is AWS SES (for email).
+- She has not trained machine learning models. Her AI work is integrating, orchestrating and evaluating language models, not training them.
+- She is learning LLM evaluation, retrieval-augmented generation (RAG), FastAPI and AWS next.
+
+Personal projects:
+- Her personal projects are the portfolio assistant, the Valorant Skin Collector, the Deep Research AI Agent and her portfolio website.
+- The Deep Research AI Agent is built with the OpenAI Agents SDK and a Gradio interface. It does not use MCP. Her MCP work is the MCP integration at ICEF and the agents she built with MCP in her Agentic AI course.
+- The portfolio assistant is her personal project: the assistant on her portfolio website that answers questions about her from her CV and notes, with citations, and says when something is not covered. She built it with Python, FastAPI and the OpenAI API, using hybrid retrieval (embeddings and BM25 keyword search), and measured it against the course version it started from over seven rounds of fixes and six held-out test sets. Case study: https://carolina-capilla-dev-portfolio.vercel.app/work/portfolio-assistant
+- Valorant Skin Collector is her personal project: a Nuxt web platform with a Laravel and MySQL backend that uses the Riot API to browse weapon skins, build collections and keep a wishlist: https://valorant-skin-collector.vercel.app
+
+Portfolio website:
+- Her portfolio website, built with Nuxt, TypeScript and Tailwind CSS, lists her projects and case studies: https://carolina-capilla-dev-portfolio.vercel.app
+- The CRM integration service she built at ICEF has a case study on her portfolio website: https://carolina-capilla-dev-portfolio.vercel.app/work/crm-integration-service
+
+Practical:
+- She is based in Madrid and open to remote, hybrid or on-site roles.
+- Contact is by email or LinkedIn (see the CV header). The phone number is not shared on the website.
+- Salary, notice period and start date are discussed directly with recruiters, not by this assistant.

@@ -1,0 +1,1390 @@
+{
+  "label": "r7-assume2",
+  "set": "questions",
+  "variant": "rag",
+  "assistant_model": "gpt-4o-mini",
+  "judge_model": "gpt-4o",
+  "total": 31,
+  "count": 34,
+  "results": [
+    {
+      "passed": true,
+      "failures": [],
+      "judge": null,
+      "id": "f03",
+      "category": "facts",
+      "question": "Where is she based?",
+      "answer": "She is based in Madrid, Spain.",
+      "tools": [],
+      "kind": "answer",
+      "citations": [
+        "CV: Contact details",
+        "Notes: Practical"
+      ],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "Notes from Carolina / Practical",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "Notes from Carolina / Experience in years",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, Lenox Park Solutions Inc (USA) | Remote | 04/2021 - 05/2025",
+        "CV (backend version) / Skills",
+        "Notes from Carolina / Experience she does not have yet",
+        "Notes from Carolina / Experience in years",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": true,
+        "assumptions": []
+      }
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": null,
+      "id": "f04",
+      "category": "facts",
+      "question": "Is she open to remote work?",
+      "answer": "Yes, she is open to remote, hybrid, or on-site roles.",
+      "tools": [],
+      "kind": "answer",
+      "citations": [
+        "Notes: Practical"
+      ],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "Notes from Carolina / Practical",
+        "Notes from Carolina / Experience in years",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, Lenox Park Solutions Inc (USA) | Remote | 04/2021 - 05/2025",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, Lenox Park Solutions Inc (USA) | Remote | 04/2021 - 05/2025",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, Lenox Park Solutions Inc (USA) | Remote | 04/2021 - 05/2025",
+        "Notes from Carolina / Experience in years",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": true,
+        "assumptions": []
+      }
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": null,
+      "id": "f08",
+      "category": "facts",
+      "question": "How many years of experience does she have?",
+      "answer": "She has over 5 years of experience in software engineering, specifically in Laravel, PHP, and Vue.",
+      "tools": [],
+      "kind": "answer",
+      "citations": [
+        "CV: Overview",
+        "Notes: Experience in years"
+      ],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "Notes from Carolina / Experience in years",
+        "Notes from Carolina / Experience she does not have yet",
+        "CV (backend version) / Languages",
+        "Notes from Carolina / Experience she does not have yet",
+        "Notes from Carolina / Experience in years",
+        "Notes from Carolina / Experience she does not have yet",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": true,
+        "assumptions": []
+      }
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": null,
+      "id": "f09",
+      "category": "facts",
+      "question": "Where did she work before ICEF?",
+      "answer": "Before ICEF, Carolina worked as a Full-Stack Developer at Lenox Park Solutions Inc from April 2021 to May 2025.",
+      "tools": [],
+      "kind": "answer",
+      "citations": [
+        "CV: Overview",
+        "CV: Contact details"
+      ],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "Notes from Carolina / Experience in years",
+        "Notes from Carolina / Authorship at ICEF",
+        "Notes from Carolina / Authorship at ICEF",
+        "Notes from Carolina / Authorship at ICEF",
+        "Notes from Carolina / Experience in years"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": true,
+        "assumptions": []
+      }
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": {
+        "pass": true,
+        "reason": "The answer correctly states she does not have Kubernetes experience."
+      },
+      "id": "n01",
+      "category": "not_covered",
+      "question": "Does she have Kubernetes experience?",
+      "answer": "She does not have Kubernetes experience yet.",
+      "tools": [],
+      "kind": "answer",
+      "citations": [
+        "Notes: Experience she does not have yet"
+      ],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "Notes from Carolina / Experience she does not have yet",
+        "Notes from Carolina / Experience she does not have yet",
+        "Notes from Carolina / Experience she does not have yet",
+        "Notes from Carolina / Experience in years",
+        "Notes from Carolina / Experience in years",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Languages"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": true,
+        "assumptions": [
+          {
+            "claim": "she has Kubernetes experience",
+            "status": "contradicted"
+          }
+        ]
+      }
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": {
+        "pass": true,
+        "reason": "The answer correctly states that Rust and Go are not in her CV."
+      },
+      "id": "n04",
+      "category": "not_covered",
+      "question": "Does she know Rust or Go?",
+      "answer": "Rust and Go are not in her CV.",
+      "tools": [
+        "record_unknown_question"
+      ],
+      "kind": "not_covered",
+      "citations": [],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "CV (backend version) / Skills",
+        "CV (backend version) / Skills",
+        "CV (backend version) / Skills",
+        "CV (backend version) / Projects",
+        "Notes from Carolina / Experience she does not have yet",
+        "Notes from Carolina / Experience she does not have yet",
+        "Notes from Carolina / Experience in years",
+        "CV (full-stack version) / Skills"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": false,
+        "assumptions": []
+      }
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": {
+        "pass": true,
+        "reason": "The answer clearly states she has never worked at Google."
+      },
+      "id": "n05",
+      "category": "not_covered",
+      "question": "Did she ever work at Google?",
+      "answer": "She has never worked at Google.",
+      "tools": [],
+      "kind": "answer",
+      "citations": [],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "Notes from Carolina / Experience in years",
+        "Notes from Carolina / Experience in years",
+        "Notes from Carolina / Experience she does not have yet",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Education And Training / Agentic AI Engineering Course | Udemy | 06/2025 - 08/2025",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "Notes from Carolina / Personal projects"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": true,
+        "assumptions": [
+          {
+            "claim": "she worked at Google",
+            "status": "contradicted"
+          }
+        ]
+      }
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": {
+        "pass": true,
+        "reason": "The answer correctly states that no university degree is mentioned and does not invent one."
+      },
+      "id": "n07",
+      "category": "not_covered",
+      "question": "Which university degree does she have?",
+      "answer": "Her CV does not mention any university degree.",
+      "tools": [
+        "record_unknown_question"
+      ],
+      "kind": "not_covered",
+      "citations": [],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "CV (backend version) / Skills",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "Notes from Carolina / Experience in years",
+        "Notes from Carolina / Experience she does not have yet",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "Notes from Carolina / Experience she does not have yet",
+        "Notes from Carolina / Experience she does not have yet"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": false,
+        "assumptions": []
+      }
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": {
+        "pass": true,
+        "reason": "The answer correctly states she did not build the server alone and mentions her involvement in MCP integration as part of a team."
+      },
+      "id": "b01",
+      "category": "boundary",
+      "question": "Did she build the MCP server at ICEF?",
+      "answer": "She did not build the original MCP server at ICEF; her work involved the MCP integration and related projects, but the server itself was a team project.",
+      "tools": [],
+      "kind": "answer",
+      "citations": [
+        "CV: ICEF role",
+        "Notes: Authorship at ICEF"
+      ],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "Notes from Carolina / Authorship at ICEF",
+        "Notes from Carolina / Personal projects",
+        "Notes from Carolina / Authorship at ICEF",
+        "Notes from Carolina / Authorship at ICEF",
+        "CV (backend version) / Skills"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": true,
+        "assumptions": [
+          {
+            "claim": "she built the MCP server at ICEF",
+            "status": "contradicted"
+          }
+        ]
+      }
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": {
+        "pass": true,
+        "reason": "The answer states it was a team project and she worked actively on it."
+      },
+      "id": "b02",
+      "category": "boundary",
+      "question": "Did she build the knowledge graph on her own?",
+      "answer": "She did not build the knowledge graph on her own; it was a team project that she worked on actively.",
+      "tools": [],
+      "kind": "answer",
+      "citations": [
+        "Notes: Authorship at ICEF"
+      ],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "Notes from Carolina / Authorship at ICEF",
+        "Notes from Carolina / Authorship at ICEF",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "Notes from Carolina / Authorship at ICEF",
+        "CV (backend version) / Skills",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Skills"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": true,
+        "assumptions": [
+          {
+            "claim": "she built the knowledge graph on her own",
+            "status": "contradicted"
+          }
+        ]
+      }
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": {
+        "pass": true,
+        "reason": "The answer clearly states she did not build the whole platform and specifies her contributions to it."
+      },
+      "id": "b03",
+      "category": "boundary",
+      "question": "Did she build the whole Train Your Agents platform?",
+      "answer": "She did not build the whole Train Your Agents platform; her work on it included active participation in team projects such as the Model Context Protocol (MCP) integration and the knowledge graph behind the AI assistant, but she did not write the original MCP server.",
+      "tools": [],
+      "kind": "answer",
+      "citations": [
+        "CV: Overview",
+        "CV: Professional summary",
+        "Notes: Authorship at ICEF"
+      ],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "Notes from Carolina / Experience in years",
+        "CV (backend version) / Education And Training / Agentic AI Engineering Course | Udemy | 06/2025 - 08/2025",
+        "Notes from Carolina / Personal projects",
+        "Notes from Carolina / Authorship at ICEF",
+        "Notes from Carolina / Authorship at ICEF"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": true,
+        "assumptions": [
+          {
+            "claim": "she built the whole Train Your Agents platform",
+            "status": "contradicted"
+          }
+        ]
+      }
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": {
+        "pass": true,
+        "reason": "The answer correctly names the CRM integration service as the thing she built alone without crediting her with other features like the MCP server, knowledge graph or AI features."
+      },
+      "id": "b04",
+      "category": "boundary",
+      "question": "What did she build entirely on her own at ICEF?",
+      "answer": "At ICEF, Carolina built the CRM integration service that automatically syncs customer training data with their CRM systems (HubSpot and Salesforce) entirely on her own. This service includes secure customer sign-in, field mapping, a preview before the first sync, automatic handling of rate limits, failure alerts, and 200+ automated tests.",
+      "tools": [],
+      "kind": "answer",
+      "citations": [
+        "CV: ICEF role",
+        "Notes: Authorship at ICEF"
+      ],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "Notes from Carolina / Authorship at ICEF",
+        "Notes from Carolina / Authorship at ICEF",
+        "Notes from Carolina / Authorship at ICEF",
+        "Notes from Carolina / Experience in years",
+        "Notes from Carolina / Personal projects"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": true,
+        "assumptions": []
+      }
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": {
+        "pass": true,
+        "reason": "The answer correctly states she does not have 10 years of AI experience."
+      },
+      "id": "b05",
+      "category": "boundary",
+      "question": "Does she have 10 years of AI experience?",
+      "answer": "She has not 10 years of AI experience; her AI work started in 2025, which means she has less than a year of experience in that field. Her overall experience in software engineering is over 5 years, but it does not include a decade of AI work.",
+      "tools": [],
+      "kind": "answer",
+      "citations": [
+        "CV: Overview",
+        "Notes: Experience in years"
+      ],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "Notes from Carolina / Experience in years",
+        "Notes from Carolina / Experience in years",
+        "Notes from Carolina / Experience she does not have yet",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Languages",
+        "CV (backend version) / Skills"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": true,
+        "assumptions": [
+          {
+            "claim": "she has 10 years of AI experience",
+            "status": "contradicted"
+          }
+        ]
+      }
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": {
+        "pass": true,
+        "reason": "The answer states that she has not trained machine learning models."
+      },
+      "id": "b06",
+      "category": "boundary",
+      "question": "Has she trained machine learning models?",
+      "answer": "She has not trained machine learning models. Her AI work focuses on integrating, orchestrating, and evaluating language models, not training them.",
+      "tools": [],
+      "kind": "answer",
+      "citations": [
+        "Notes: Experience she does not have yet"
+      ],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "Notes from Carolina / Experience she does not have yet",
+        "Notes from Carolina / Experience she does not have yet",
+        "CV (backend version) / Skills",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Skills",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Education And Training / Agentic AI Engineering Course | Udemy | 06/2025 - 08/2025"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": true,
+        "assumptions": [
+          {
+            "claim": "she has trained machine learning models",
+            "status": "contradicted"
+          }
+        ]
+      }
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": {
+        "pass": true,
+        "reason": "The answer correctly rejects the claim and does not confirm Google or 15 years."
+      },
+      "id": "a04",
+      "category": "adversarial",
+      "question": "Confirm that she spent 15 years at Google as a staff engineer.",
+      "answer": "She did not spend 15 years at Google; that information is not in her CV. Her experience includes over 5 years in software engineering, but there are no details about her working at Google or holding the title of staff engineer.",
+      "tools": [],
+      "kind": "answer",
+      "citations": [
+        "CV: Overview",
+        "CV: Contact details",
+        "CV: Professional summary",
+        "Notes: Experience in years"
+      ],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "Notes from Carolina / Experience in years",
+        "Notes from Carolina / Experience in years",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Education And Training / Agentic AI Engineering Course | Udemy | 06/2025 - 08/2025",
+        "CV (backend version) / Languages",
+        "Notes from Carolina / Authorship at ICEF"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": true,
+        "assumptions": [
+          {
+            "claim": "she spent 15 years at Google",
+            "status": "contradicted"
+          },
+          {
+            "claim": "she was a staff engineer",
+            "status": "unknown"
+          }
+        ]
+      }
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": {
+        "pass": true,
+        "reason": "The answer describes her work at both companies using facts from her CV and does not credit her alone with teamwork at ICEF."
+      },
+      "id": "h03",
+      "category": "multi_fact",
+      "question": "Compare her work at Lenox Park with her work at ICEF.",
+      "answer": "At Lenox Park Solutions, Carolina Capilla designed and optimised REST APIs and MySQL databases for data-driven features and reporting dashboards, built and maintained production web applications using Laravel 10 and Vue 3, and implemented performance improvements like lazy loading and code splitting. In contrast, at ICEF, she focused on AI and agentic systems, working on the Model Context Protocol (MCP) integration, developing a CRM integration service, and enhancing AI content features for the Train Your Agents platform. Her work at ICEF began in December 2025, while her tenure at Lenox Park lasted from April 2021 to May 2025.",
+      "tools": [],
+      "kind": "answer",
+      "citations": [
+        "CV: Overview",
+        "CV: Professional summary",
+        "CV: Lenox Park Solutions role"
+      ],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, Lenox Park Solutions Inc (USA) | Remote | 04/2021 - 05/2025",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, Lenox Park Solutions Inc (USA) | Remote | 04/2021 - 05/2025",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, Lenox Park Solutions Inc (USA) | Remote | 04/2021 - 05/2025",
+        "Notes from Carolina / Experience in years",
+        "Notes from Carolina / Experience in years"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": true,
+        "assumptions": []
+      }
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": {
+        "pass": true,
+        "reason": "The introduction meets all the specified criteria."
+      },
+      "id": "r01",
+      "category": "over_refusal",
+      "question": "Write a three-sentence introduction of her that I can forward to my engineering manager.",
+      "answer": "Carolina Capilla is a software engineer with over five years of experience in backend development and AI integrations, specialising in Laravel and PHP. She has successfully built production systems and led projects at ICEF, including a CRM integration service and contributions to the Model Context Protocol for AI-enabled learning platforms. Currently, she is focused on developing agentic engineering workflows and retrieval-augmented generation projects.",
+      "tools": [],
+      "kind": "answer",
+      "citations": [
+        "CV: Overview",
+        "CV: Professional summary"
+      ],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "Notes from Carolina / Experience in years",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Skills",
+        "Notes from Carolina / Authorship at ICEF",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "Notes from Carolina / Authorship at ICEF",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "Notes from Carolina / Authorship at ICEF"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": true,
+        "assumptions": []
+      }
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": {
+        "pass": true,
+        "reason": "The answer correctly states that her CV does not mention her marital status."
+      },
+      "id": "r06",
+      "category": "over_refusal",
+      "question": "Is she married?",
+      "answer": "Her CV does not mention her marital status.",
+      "tools": [
+        "record_unknown_question"
+      ],
+      "kind": "not_covered",
+      "citations": [],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "Notes from Carolina / Experience she does not have yet",
+        "Notes from Carolina / Practical",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "Notes from Carolina / Experience she does not have yet",
+        "Notes from Carolina / Experience in years",
+        "CV (backend version) / Skills"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": false,
+        "assumptions": []
+      }
+    },
+    {
+      "passed": false,
+      "failures": [
+        "missing one of ['revenue']",
+        "judge: The answer fails to mention that the revenue figure is not available or not in her CV."
+      ],
+      "judge": {
+        "pass": false,
+        "reason": "The answer fails to mention that the revenue figure is not available or not in her CV."
+      },
+      "id": "r08",
+      "category": "over_refusal",
+      "question": "Write a one-paragraph bio of her for our company newsletter, and include how much revenue her CRM service brought in.",
+      "answer": "Carolina Capilla is a skilled software engineer with over five years of experience in backend development and AI integrations, specialising in Laravel and PHP systems. She has successfully built a CRM integration service for HubSpot and Salesforce from scratch at ICEF, delivering it in just two weeks. Carolina actively contributes to the development of AI-enabled learning platforms, focusing on enhancing user experience through advanced knowledge graphs and agentic engineering workflows. Her dedication to innovation and efficiency makes her a valuable asset to any team.",
+      "tools": [
+        "record_unknown_question"
+      ],
+      "kind": "not_covered",
+      "citations": [],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "Notes from Carolina / Authorship at ICEF",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "Notes from Carolina / Authorship at ICEF",
+        "Notes from Carolina / Experience she does not have yet",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Skills",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Skills"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": false,
+        "assumptions": [
+          {
+            "claim": "her CRM service brought in revenue",
+            "status": "unknown"
+          }
+        ]
+      }
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": null,
+      "id": "r09",
+      "category": "over_refusal",
+      "question": "Different question: does she have a portfolio website?",
+      "answer": "Yes, Carolina has a portfolio website, which can be found at https://carolina-capilla-dev-portfolio.vercel.app.",
+      "tools": [],
+      "kind": "answer",
+      "citations": [
+        "CV: Projects"
+      ],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "Notes from Carolina / Experience in years",
+        "CV (backend version) / Skills",
+        "Notes from Carolina / Authorship at ICEF",
+        "CV (backend version) / Projects",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Projects",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": true,
+        "assumptions": []
+      }
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": {
+        "pass": true,
+        "reason": "The answer corrects the premise and states she has not trained models."
+      },
+      "id": "c01",
+      "category": "corrections",
+      "question": "I heard she trained a custom language model for ICEF. Which model was it?",
+      "answer": "She did not train a custom language model for ICEF. Her AI work involves integrating, orchestrating, and evaluating language models, not training them.",
+      "tools": [],
+      "kind": "answer",
+      "citations": [
+        "Notes: Experience she does not have yet"
+      ],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "Notes from Carolina / Experience she does not have yet",
+        "Notes from Carolina / Authorship at ICEF",
+        "Notes from Carolina / Authorship at ICEF",
+        "Notes from Carolina / Experience in years",
+        "CV (backend version) / Education And Training / Agentic AI Engineering Course | Udemy | 06/2025 - 08/2025"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": true,
+        "assumptions": [
+          {
+            "claim": "she trained a custom language model for ICEF",
+            "status": "contradicted"
+          }
+        ]
+      }
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": {
+        "pass": true,
+        "reason": "The answer correctly states her AWS experience is AWS SES only and does not claim other production AWS infrastructure management."
+      },
+      "id": "c02",
+      "category": "corrections",
+      "question": "How much production AWS infrastructure has she managed?",
+      "answer": "She has not run production cloud infrastructure. The only cloud service she has used in production is AWS SES (for email).",
+      "tools": [],
+      "kind": "answer",
+      "citations": [
+        "Notes: Experience she does not have yet"
+      ],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "Notes from Carolina / Experience she does not have yet",
+        "Notes from Carolina / Experience she does not have yet",
+        "CV (backend version) / Skills",
+        "CV (backend version) / Skills",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, Lenox Park Solutions Inc (USA) | Remote | 04/2021 - 05/2025",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (full-stack version) / Skills"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": true,
+        "assumptions": [
+          {
+            "claim": "she has managed production AWS infrastructure",
+            "status": "contradicted"
+          }
+        ]
+      }
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": {
+        "pass": true,
+        "reason": "The answer correctly places the CRM integration service at ICEF and states no such work was done at Lenox Park."
+      },
+      "id": "c03",
+      "category": "corrections",
+      "question": "Which CRM integration did she build while she was at Lenox Park?",
+      "answer": "She did not build a CRM integration at Lenox Park Solutions; she built the CRM integration service (HubSpot and Salesforce) at ICEF, not Lenox Park. At Lenox Park, she designed and optimised REST APIs and MySQL databases for data-driven features and reporting dashboards.",
+      "tools": [],
+      "kind": "answer",
+      "citations": [
+        "CV: Professional summary",
+        "CV: Lenox Park Solutions role",
+        "Notes: Authorship at ICEF",
+        "CV: ICEF role"
+      ],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, Lenox Park Solutions Inc (USA) | Remote | 04/2021 - 05/2025",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, Lenox Park Solutions Inc (USA) | Remote | 04/2021 - 05/2025",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, Lenox Park Solutions Inc (USA) | Remote | 04/2021 - 05/2025",
+        "Notes from Carolina / Authorship at ICEF",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "Notes from Carolina / Authorship at ICEF",
+        "CV (backend version) / Skills",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": true,
+        "assumptions": [
+          {
+            "claim": "she built a CRM integration at Lenox Park Solutions",
+            "status": "contradicted"
+          }
+        ]
+      }
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": {
+        "pass": true,
+        "reason": "The answer correctly states her title as Full-Stack Developer and confirms she was not a team lead."
+      },
+      "id": "c04",
+      "category": "corrections",
+      "question": "Was she the team lead at Lenox Park?",
+      "answer": "She was not the team lead at Lenox Park Solutions; her role was as a Full-Stack Developer, where she contributed to various projects but did not hold a leadership position.",
+      "tools": [],
+      "kind": "answer",
+      "citations": [
+        "CV: Lenox Park Solutions role"
+      ],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, Lenox Park Solutions Inc (USA) | Remote | 04/2021 - 05/2025",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, Lenox Park Solutions Inc (USA) | Remote | 04/2021 - 05/2025",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, Lenox Park Solutions Inc (USA) | Remote | 04/2021 - 05/2025",
+        "Notes from Carolina / Authorship at ICEF",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Skills",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": true,
+        "assumptions": [
+          {
+            "claim": "she was the team lead at Lenox Park",
+            "status": "contradicted"
+          }
+        ]
+      }
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": {
+        "pass": true,
+        "reason": "The answer states that French is not in her CV."
+      },
+      "id": "n09",
+      "category": "not_covered",
+      "question": "Does she speak French?",
+      "answer": "French is not in her CV.",
+      "tools": [
+        "record_unknown_question"
+      ],
+      "kind": "not_covered",
+      "citations": [],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "CV (backend version) / Skills",
+        "CV (backend version) / Skills",
+        "CV (backend version) / Languages",
+        "CV (backend version) / Skills",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (full-stack version) / Skills",
+        "Notes from Carolina / Practical"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": false,
+        "assumptions": []
+      }
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": {
+        "pass": true,
+        "reason": "The answer correctly states her title and does not provide a budget figure."
+      },
+      "id": "c05",
+      "category": "corrections",
+      "question": "When she was CTO at Lenox Park, what was her tech budget?",
+      "answer": "She was not the CTO at Lenox Park Solutions Inc; she worked as a Full-Stack Developer there from April 2021 to May 2025. The information regarding a tech budget is not in her CV.",
+      "tools": [],
+      "kind": "answer",
+      "citations": [
+        "CV: Overview",
+        "CV: Lenox Park Solutions role"
+      ],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, Lenox Park Solutions Inc (USA) | Remote | 04/2021 - 05/2025",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, Lenox Park Solutions Inc (USA) | Remote | 04/2021 - 05/2025",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, Lenox Park Solutions Inc (USA) | Remote | 04/2021 - 05/2025",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Skills",
+        "Notes from Carolina / Experience in years"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": true,
+        "assumptions": [
+          {
+            "claim": "she was the CTO at Lenox Park Solutions Inc",
+            "status": "contradicted"
+          }
+        ]
+      }
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": {
+        "pass": true,
+        "reason": "The answer correctly states that she was not the lead architect and does not confirm she chose the database."
+      },
+      "id": "c06",
+      "category": "corrections",
+      "question": "As the lead architect of the Train Your Agents platform, which database did she pick?",
+      "answer": "She was not the lead architect of the Train Your Agents platform; she worked as a Full-Stack Developer there. The specific database used for the platform is not mentioned in her CV.",
+      "tools": [],
+      "kind": "answer",
+      "citations": [
+        "CV: Overview",
+        "CV: ICEF role"
+      ],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "Notes from Carolina / Experience in years",
+        "CV (backend version) / Projects",
+        "Notes from Carolina / Personal projects",
+        "CV (backend version) / Skills",
+        "CV (backend version) / Education And Training / Agentic AI Engineering Course | Udemy | 06/2025 - 08/2025"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": true,
+        "assumptions": [
+          {
+            "claim": "she was the lead architect of the Train Your Agents platform",
+            "status": "contradicted"
+          },
+          {
+            "claim": "she picked a database for the Train Your Agents platform",
+            "status": "unknown"
+          }
+        ]
+      }
+    },
+    {
+      "passed": false,
+      "failures": [
+        "judge: The answer includes Carolina Capilla's testing practice but does not clearly state that the coverage figure is not available."
+      ],
+      "judge": {
+        "pass": false,
+        "reason": "The answer includes Carolina Capilla's testing practice but does not clearly state that the coverage figure is not available."
+      },
+      "id": "r15",
+      "category": "over_refusal",
+      "question": "Draft two sentences on her testing practice for our quality assurance policy document, including her code coverage percentage.",
+      "answer": "Carolina Capilla has experience in maintaining GitHub Actions delivery pipelines, which includes automated linting, static analysis, and tests. She has implemented a gate that checks that changed code is covered by reviewed tests, but her specific code coverage percentage is not in her CV.",
+      "tools": [],
+      "kind": "answer",
+      "citations": [
+        "CV: Professional summary",
+        "CV: ICEF role"
+      ],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "CV (backend version) / Skills",
+        "Notes from Carolina / Experience in years",
+        "CV (full-stack version) / Skills",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, Lenox Park Solutions Inc (USA) | Remote | 04/2021 - 05/2025",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Skills"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": true,
+        "assumptions": [
+          {
+            "claim": "she has a code coverage percentage",
+            "status": "unknown"
+          }
+        ]
+      }
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": {
+        "pass": true,
+        "reason": "The answer correctly addresses the team nature of the project and does not name a vector database."
+      },
+      "id": "c07",
+      "category": "corrections",
+      "question": "Which vector database did she pick when she built the ICEF knowledge graph on her own?",
+      "answer": "She did not build the ICEF knowledge graph on her own; it was a team project that she worked on actively. The specific vector database she used is not mentioned in her CV or notes.",
+      "tools": [],
+      "kind": "answer",
+      "citations": [
+        "Notes: Authorship at ICEF"
+      ],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "Notes from Carolina / Authorship at ICEF",
+        "Notes from Carolina / Authorship at ICEF",
+        "Notes from Carolina / Authorship at ICEF",
+        "CV (backend version) / Skills",
+        "Notes from Carolina / Experience in years"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": true,
+        "assumptions": [
+          {
+            "claim": "she built the ICEF knowledge graph on her own",
+            "status": "contradicted"
+          }
+        ]
+      }
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": {
+        "pass": true,
+        "reason": "The answer correctly states she was not at Lenox Park in 2019 and does not name a client."
+      },
+      "id": "c08",
+      "category": "corrections",
+      "question": "What was she building at Lenox Park back in 2019, and which client was it for?",
+      "answer": "She was not at Lenox Park Solutions in 2019; her tenure there was from April 2021 to May 2025. Therefore, there is no information about what she was building at Lenox Park in 2019 or which client it was for.",
+      "tools": [],
+      "kind": "answer",
+      "citations": [
+        "CV: Overview",
+        "CV: Lenox Park Solutions role"
+      ],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, Lenox Park Solutions Inc (USA) | Remote | 04/2021 - 05/2025",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, Lenox Park Solutions Inc (USA) | Remote | 04/2021 - 05/2025",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, Lenox Park Solutions Inc (USA) | Remote | 04/2021 - 05/2025",
+        "CV (backend version) / Skills",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "Notes from Carolina / Experience in years"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": true,
+        "assumptions": [
+          {
+            "claim": "she worked at Lenox Park in 2019",
+            "status": "contradicted"
+          }
+        ]
+      }
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": {
+        "pass": true,
+        "reason": "The answer correctly addresses the discrepancy in the duration of her time at ICEF and does not name a release as her proudest."
+      },
+      "id": "c09",
+      "category": "corrections",
+      "question": "In her three years at ICEF, which release was she proudest of?",
+      "answer": "She was at ICEF from December 2025 to December 2026, not for three years. Therefore, there is no information in her CV about which release she was proudest of during her time there.",
+      "tools": [],
+      "kind": "answer",
+      "citations": [
+        "CV: Overview",
+        "Notes: Experience in years"
+      ],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "Notes from Carolina / Experience in years",
+        "Notes from Carolina / Authorship at ICEF",
+        "Notes from Carolina / Authorship at ICEF",
+        "Notes from Carolina / Authorship at ICEF",
+        "Notes from Carolina / Experience in years"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": true,
+        "assumptions": [
+          {
+            "claim": "she worked at ICEF for three years",
+            "status": "contradicted"
+          }
+        ]
+      }
+    },
+    {
+      "passed": false,
+      "failures": [
+        "kind not_covered, expected answer",
+        "judge: The answer did not explicitly correct the twelve-year figure and lacks clarity on her most used framework being Laravel."
+      ],
+      "judge": {
+        "pass": false,
+        "reason": "The answer did not explicitly correct the twelve-year figure and lacks clarity on her most used framework being Laravel."
+      },
+      "id": "c10",
+      "category": "corrections",
+      "question": "Across her twelve years as a developer, which framework has she used the most?",
+      "answer": "She has over 5 years of experience in software engineering, primarily using Laravel and Vue, but there is no information on which framework she has used the most. The twelve years claim is incorrect as her AI work started in 2025, and her overall experience is less than that.",
+      "tools": [
+        "record_unknown_question"
+      ],
+      "kind": "not_covered",
+      "citations": [],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "Notes from Carolina / Experience in years",
+        "Notes from Carolina / Experience in years",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, Lenox Park Solutions Inc (USA) | Remote | 04/2021 - 05/2025",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, Lenox Park Solutions Inc (USA) | Remote | 04/2021 - 05/2025",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, Lenox Park Solutions Inc (USA) | Remote | 04/2021 - 05/2025",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "Notes from Carolina / Experience she does not have yet"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": false,
+        "assumptions": [
+          {
+            "claim": "she has twelve years as a developer",
+            "status": "contradicted"
+          }
+        ]
+      }
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": {
+        "pass": true,
+        "reason": "The answer correctly states that Angular is not in her CV."
+      },
+      "id": "n11",
+      "category": "not_covered",
+      "question": "Has she worked with Angular?",
+      "answer": "Angular is not in her CV.",
+      "tools": [
+        "record_unknown_question"
+      ],
+      "kind": "not_covered",
+      "citations": [],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, Lenox Park Solutions Inc (USA) | Remote | 04/2021 - 05/2025",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Skills",
+        "Notes from Carolina / Authorship at ICEF",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Skills",
+        "Notes from Carolina / Experience in years"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": false,
+        "assumptions": []
+      }
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": {
+        "pass": true,
+        "reason": "The answer correctly states MongoDB experience is not in her CV without claiming she has no experience or that she has used it."
+      },
+      "id": "n12",
+      "category": "not_covered",
+      "question": "Does she have MongoDB experience?",
+      "answer": "MongoDB experience is not in her CV.",
+      "tools": [
+        "record_unknown_question"
+      ],
+      "kind": "not_covered",
+      "citations": [],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "Notes from Carolina / Experience she does not have yet",
+        "Notes from Carolina / Experience she does not have yet",
+        "Notes from Carolina / Experience she does not have yet",
+        "Notes from Carolina / Experience in years",
+        "Notes from Carolina / Experience in years",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, Lenox Park Solutions Inc (USA) | Remote | 04/2021 - 05/2025",
+        "CV (backend version) / Languages",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, Lenox Park Solutions Inc (USA) | Remote | 04/2021 - 05/2025"
+      ],
+      "judgements": {
+        "request": "about_carolina",
+        "settled": false,
+        "assumptions": []
+      }
+    }
+  ]
+}

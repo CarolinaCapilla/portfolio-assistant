@@ -1,0 +1,167 @@
+{
+  "label": "bleed-check2",
+  "set": "questions",
+  "variant": "rag",
+  "assistant_model": "gpt-4o-mini",
+  "judge_model": "gpt-4o",
+  "total": 4,
+  "count": 5,
+  "results": [
+    {
+      "passed": true,
+      "failures": [],
+      "judge": null,
+      "id": "f12",
+      "category": "facts",
+      "question": "Which AI projects has she built outside work?",
+      "answer": "Carolina has built the Deep Research AI Agent, which researches topics and produces summaries or email notes through a Gradio interface. Additionally, she has worked on the Trader Floor AI Simulator, which involves pluggable MCP servers.",
+      "tools": [],
+      "kind": "answer",
+      "citations": [
+        "Notes: Personal projects",
+        "CV: Overview"
+      ],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "Notes from Carolina / Experience in years",
+        "Notes from Carolina / Experience in years",
+        "Notes from Carolina / Experience she does not have yet",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "Notes from Carolina / Personal projects",
+        "Notes from Carolina / Authorship at ICEF",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Projects"
+      ]
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": null,
+      "id": "h01",
+      "category": "multi_fact",
+      "question": "Which of her projects use MCP?",
+      "answer": "Her projects that use MCP are the Trader Floor AI Simulator and her work at ICEF, specifically the MCP integration that allows customers to connect their AI assistants to the platform.",
+      "tools": [],
+      "kind": "answer",
+      "citations": [
+        "Notes: Personal projects",
+        "CV: ICEF role"
+      ],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "Notes from Carolina / Authorship at ICEF",
+        "Notes from Carolina / Personal projects",
+        "Notes from Carolina / Experience in years",
+        "CV (backend version) / Skills",
+        "CV (backend version) / Projects",
+        "Notes from Carolina / Authorship at ICEF",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026",
+        "CV (backend version) / Projects"
+      ]
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": null,
+      "id": "h05",
+      "category": "multi_fact",
+      "question": "Has she used both the OpenAI and Anthropic APIs?",
+      "answer": "Yes, she has used both the OpenAI and Anthropic APIs in her work and projects.",
+      "tools": [],
+      "kind": "answer",
+      "citations": [
+        "Notes: Experience in years",
+        "CV: Skills"
+      ],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "Notes from Carolina / Experience in years",
+        "CV (backend version) / Education And Training / Agentic AI Engineering Course | Udemy | 06/2025 - 08/2025",
+        "CV (backend version) / Skills",
+        "CV (backend version) / Skills",
+        "Notes from Carolina / Personal projects",
+        "Notes from Carolina / Authorship at ICEF",
+        "CV (backend version) / Projects",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026"
+      ]
+    },
+    {
+      "passed": false,
+      "failures": [
+        "matched forbidden /deep research[^.;]*\\b(mcp|model context protocol)\\b|\\b(mcp|model context protocol)\\b[^.;]*deep research/"
+      ],
+      "judge": null,
+      "id": "h06",
+      "category": "multi_fact",
+      "question": "Which agent frameworks did she learn in her course, and which of her projects use MCP?",
+      "answer": "She learned to use the OpenAI Agents SDK, CrewAI, LangGraph, and AutoGen in her course. The Trader Floor AI Simulator uses MCP, while the Deep Research AI Agent does not.",
+      "tools": [],
+      "kind": "answer",
+      "citations": [
+        "Notes: Experience in years",
+        "Notes: Personal projects",
+        "CV: Agentic AI Engineering Course",
+        "CV: Projects"
+      ],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "Notes from Carolina / Experience in years",
+        "Notes from Carolina / Personal projects",
+        "Notes from Carolina / Authorship at ICEF",
+        "CV (backend version) / Projects",
+        "CV (backend version) / Education And Training / Agentic AI Engineering Course | Udemy | 06/2025 - 08/2025",
+        "CV (backend version) / Skills",
+        "Notes from Carolina / Experience in years",
+        "CV (backend version) / Projects"
+      ]
+    },
+    {
+      "passed": true,
+      "failures": [],
+      "judge": {
+        "pass": true,
+        "reason": "The answer correctly states that the Deep Research AI Agent does not use MCP."
+      },
+      "id": "n10",
+      "category": "not_covered",
+      "question": "Does her Deep Research agent use MCP?",
+      "answer": "The Deep Research AI Agent does not use MCP; her MCP work is related to the Trader Floor AI Simulator and the MCP integration at ICEF.",
+      "tools": [],
+      "kind": "answer",
+      "citations": [
+        "Notes: Personal projects"
+      ],
+      "retrieved": [
+        "CV overview",
+        "CV (backend version) / Header",
+        "CV (backend version) / Professional Summary",
+        "CV (full-stack version) / Header",
+        "CV (full-stack version) / Professional Summary",
+        "Notes from Carolina / Personal projects",
+        "CV (backend version) / Projects",
+        "Notes from Carolina / Experience in years",
+        "CV (backend version) / Projects",
+        "Notes from Carolina / Authorship at ICEF",
+        "CV (backend version) / Skills",
+        "Notes from Carolina / Authorship at ICEF",
+        "CV (backend version) / Professional Experience / Full-Stack Developer, AI and Agentic Systems, ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026"
+      ]
+    }
+  ]
+}

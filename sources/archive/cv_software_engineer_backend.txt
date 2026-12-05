@@ -1,0 +1,79 @@
+CAROLINA CAPILLA
+Software Engineer | Backend and AI Integrations (Laravel, PHP, MCP, CRM APIs,
+DevOps)
+carolina.capilla@gmail.com | linkedin.com/in/carolina-capilla | github.com/CarolinaCapilla
+Madrid, Spain (Remote, Hybrid, or On-site)
+PROFESSIONAL SUMMARY
+Software engineer (backend and AI integrations) with 5+ years building production Laravel and PHP systems, now
+focused on AI integrations and delivery pipelines. At ICEF, built a CRM integration service (HubSpot and Salesforce)
+from scratch in two weeks and worked actively on the Model Context Protocol (MCP) integration, the knowledge graph
+behind the AI assistant and the AI content features of an AI-enabled learning platform, and maintained its GitHub
+Actions delivery pipeline. Design and run agentic engineering workflows with Claude Code, MCP servers and an
+Obsidian knowledge base every day. Building retrieval-augmented generation (RAG) and LLM evaluation projects.
+SKILLS
+AI and Agentic Engineering: Agentic AI, multi-agent orchestration, subagent pipelines, human-in-the-loop workflows,
+context and memory management, prompt engineering, grounded generation, LLM integration (OpenAI API),
+knowledge graphs
+AI Tooling and MCP: Model Context Protocol (MCP) servers and clients, Claude Code (custom skills, subagents,
+hooks, plugins), Claude Security, GitHub Copilot, OpenAI SDK, Anthropic API, CrewAI, LangGraph, AutoGen, Python.
+MCP into Jira, Confluence, Jam, Laravel Boost, HubSpot and Playwright
+Backend: Laravel, PHP, REST APIs, partner APIs, MySQL, PostgreSQL, queues, scheduled jobs, webhooks, OAuth
+2.0, Keycloak SSO, authorisation and permissions, data migrations and backfills
+Integrations: HubSpot API, Salesforce API (Metadata API, SOQL), signed webhooks, rate-limit handling, AWS SES,
+Vimeo API, CSV and Office file imports
+DevOps and Testing: GitHub Actions, CI/CD, deployment runbooks and rollback, Docker, Git, Pest, PHPStan, Rector,
+Playwright, test-driven development, Slack alerting
+Frontend: Vue 3, Nuxt 3, Inertia, TypeScript, Tailwind CSS
+PROFESSIONAL EXPERIENCE
+Full-Stack Developer, AI and Agentic Systems
+ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026
+• Built from scratch, on my own, an integration service that automatically syncs customer training data with their CRM
+systems (HubSpot and Salesforce). It includes secure customer sign-in, field mapping, a preview before the first
+sync, automatic handling of rate limits, failure alerts and 200+ automated tests. Delivered in two weeks and verified
+against live accounts.
+• Worked actively on the Model Context Protocol (MCP) integration that lets customers connect their own AI
+assistants (ChatGPT, Claude) to the platform with consent and limited access. Delivered AI assistants that create
+draft trainings, safeguards that stop them overwriting work a person edited, and warnings before AI-built content is
+published.
+• Worked actively on a per-company knowledge graph that gives the platform's AI assistant accurate context about
+each customer, so answers are grounded in real records. Reviewed it end to end, tested it on a weekly schedule
+and checked the wording of its replies. Designed an extension of it into a suggestions page that uses the graph and
+platform analytics to recommend which trainings and content (documents, quick links) educators should create to
+engage their agents.
+• Worked on AI content features: keeping AI-generated content tied to its sources, human review of AI output before
+use, creating training material from uploaded files, and a file library that works with or without AI writing.
+• Standardised how learner progress is calculated across all dashboards and reports, and fixed customer data
+syncing with Salesforce.
+• Improved the delivery pipeline on GitHub Actions: automated linting, static analysis and tests, a gate that checks
+changed code is covered by reviewed tests, staging checks that stop at the first failure and weekly regression runs.
+Wrote the deployment runbook with rollback steps and added Slack alerts for critical failures.
+• Designed an AI-assisted development workflow in which 7 specialised AI agents plan, review, build and test each
+ticket, with human approval at key steps. Supported by an Obsidian knowledge base, persistent project memory and
+AI access to Jira and browser testing tools.
+
+Full-Stack Developer
+Lenox Park Solutions Inc (USA) | Remote | 04/2021 - 05/2025
+• Built and maintained production web applications with Laravel 10 and Vue 3 Composition API for diverse clients.
+• Led the migration of a legacy Vue 2 application to Vue 3, improving application performance by 40%.
+• Designed and optimised REST APIs and MySQL databases for data-driven features and reporting dashboards,
+using caching and query optimisation.
+• Reduced initial bundle size with lazy loading, code splitting and tree-shaking. Worked in agile teams with Jira,
+Asana and Slack.
+PROJECTS
+Trader Floor AI Simulator | Multi-agent trading simulation where AI traders research, decide and execute trades on a
+schedule, with pluggable MCP servers, a local account database and a real-time Gradio dashboard.
+https://nyask-trader-floor-ai-simulator.hf.space
+Deep Research AI Agent | Agent that researches a topic, reads sources with OpenAI and produces summaries or
+email notes through a Gradio interface. https://github.com/CarolinaCapilla/deep-research
+Valorant Skin Collector | Nuxt web platform using the Riot API to browse weapon skins, build collections and keep a
+wishlist. https://valorant-skin-collector.vercel.app
+Dev Portfolio | Personal portfolio built with Nuxt, TypeScript and Tailwind CSS.
+https://carolina-capilla-dev-portfolio.vercel.app
+EDUCATION AND TRAINING
+Agentic AI Engineering Course | Udemy | 06/2025 - 08/2025
+Agentic AI with Python and LLMs from OpenAI, Anthropic, Google and Grok. Built agents with the OpenAI Agents
+SDK, CrewAI, LangGraph, AutoGen and Model Context Protocol (MCP).
+Full-Stack Web Development Bootcamp | Le Wagon | London, UK | 04/2020 - 09/2020
+Ruby on Rails, JavaScript ES6, PostgreSQL, object-oriented programming, MVC architecture, Git and GitHub.
+LANGUAGES
+Spanish (Native) | English (Bilingual, 10 years of international experience)

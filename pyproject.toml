@@ -1,0 +1,23 @@
+[project]
+name = "portfolio-assistant"
+version = "0.1.0"
+description = "Assistant that answers questions about Carolina Capilla, built and measured step by step"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.165.0",
+    "openai>=1.50",
+    "psycopg[binary]>=3.2",
+    "python-dotenv>=1.0",
+    "requests>=2.31",
+    "uvicorn[standard]>=0.54.0",
+]
+
+[dependency-groups]
+# Only for the local Gradio chat (app.py): uv run --group chat python app.py
+chat = [
+    "gradio>=5.0",
+]
+
+# Vercel would otherwise look for the FastAPI app in app.py, which is the local Gradio chat.
+[tool.vercel]
+entrypoint = "api:app"

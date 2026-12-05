@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+# The question log stays private; the embeddings cache is published so Vercel does not rebuild it on every start.
+data/*
+!data/embeddings.json
+.gradio/
+.vercel

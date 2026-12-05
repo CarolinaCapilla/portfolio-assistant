@@ -1,0 +1,7 @@
+{
+	"functions": {
+		"api.py": {
+			"excludeFiles": "{eval/**,sources/archive/**,app.py,README.md}"
+		}
+	}
+}
