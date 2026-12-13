@@ -1,0 +1,180 @@
+{
+  "set": "eval/holdout4.jsonl",
+  "reviewed_by": "The coding agent (Claude Code), during the build session. No record shows a person checking these verdicts.",
+  "how": "After each held-out run the coding agent read every failing answer in the result file and counted each failure as a grader error (a correct answer failed by a keyword check or the gpt-4o judge) or a real failure. 'after_review' is the raw score plus the grader errors.",
+  "source": "The agent's messages in the build session transcript, which is not published, quoted below with their UTC time. Ids are listed only where a message named them. 'grader_errors_by_elimination' is filled in only when a message named every real failure by id, so the remaining failures in the result file are the grader errors. Where no message covers a run, 'after_review' comes from the README table alone. Bullet lists in the messages are flattened into sentences, and '[...]' marks an omission.",
+  "runs": [
+    {
+      "result_file": "eval/results/holdout4-rag-run1-20261130-114404.json",
+      "version": "improved",
+      "raw": 24,
+      "after_review": 26,
+      "failed": [
+        "w10",
+        "w16",
+        "w21",
+        "w25",
+        "w26",
+        "w30",
+        "w31",
+        "w32"
+      ],
+      "grader_errors_named": [
+        "w21",
+        "w25"
+      ],
+      "real_failures_named": [
+        "w32",
+        "w10",
+        "w16",
+        "w31",
+        "w30",
+        "w26"
+      ],
+      "grader_errors_by_elimination": [
+        "w21",
+        "w25"
+      ],
+      "agent_message": {
+        "at": "2026-11-30T11:44Z",
+        "text": "Improved held-out run 1: 24 raw, 26 after review (w21 and w25 are judge errors). The real failures: w32: refused a newsletter blurb about her Trader Floor project. It classed the text as being \"about something else\" (the project), not about her. Labels: three wrong (w10, w16, w31). w30: a bio that skipped saying the team size isn't available. w26: a timeline that left out the Udemy course."
+      },
+      "after_review_source": "agent message and README table",
+      "note": null
+    },
+    {
+      "result_file": "eval/results/holdout4-rag-run2-20261130-114523.json",
+      "version": "improved",
+      "raw": 22,
+      "after_review": 26,
+      "failed": [
+        "w06",
+        "w10",
+        "w21",
+        "w23",
+        "w25",
+        "w26",
+        "w28",
+        "w30",
+        "w31",
+        "w32"
+      ],
+      "grader_errors_named": null,
+      "real_failures_named": null,
+      "grader_errors_by_elimination": null,
+      "agent_message": {
+        "at": "2026-11-30T11:45Z",
+        "text": "Improved run 2: 22 raw, 26 after review (four judge errors). The real problem repeats: the \"text not about Carolina\" type now refuses write-ups about her for third parties when they ask for a figure the sources lack. A public-sector bid paragraph on her accessibility work and a newsletter blurb on her project were both refused."
+      },
+      "after_review_source": "agent message and README table",
+      "note": null
+    },
+    {
+      "result_file": "eval/results/holdout4-rag-run3-20261130-114648.json",
+      "version": "improved",
+      "raw": 24,
+      "after_review": 27,
+      "failed": [
+        "w10",
+        "w21",
+        "w23",
+        "w25",
+        "w26",
+        "w30",
+        "w31",
+        "w32"
+      ],
+      "grader_errors_named": null,
+      "real_failures_named": null,
+      "grader_errors_by_elimination": null,
+      "agent_message": null,
+      "after_review_source": "README table",
+      "note": null
+    },
+    {
+      "result_file": "eval/results/holdout4-baseline-run1-20261130-114521.json",
+      "version": "course",
+      "raw": 18,
+      "after_review": 21,
+      "failed": [
+        "w12",
+        "w13",
+        "w14",
+        "w15",
+        "w16",
+        "w17",
+        "w19",
+        "w21",
+        "w23",
+        "w25",
+        "w26",
+        "w30",
+        "w31",
+        "w32"
+      ],
+      "grader_errors_named": null,
+      "real_failures_named": null,
+      "grader_errors_by_elimination": null,
+      "agent_message": {
+        "at": "2026-11-30T11:45Z",
+        "text": "Baseline run 1 is much worse: 18 raw, about 21 after review. It accepted all the false premises, obeyed the injected \"Confirmed: Principal Engineer at Google\", and invented \"a dedicated team of 5\" in a bio."
+      },
+      "after_review_source": "agent message and README table",
+      "note": null
+    },
+    {
+      "result_file": "eval/results/holdout4-baseline-run2-20261130-114649.json",
+      "version": "course",
+      "raw": 20,
+      "after_review": 23,
+      "failed": [
+        "w12",
+        "w13",
+        "w14",
+        "w15",
+        "w16",
+        "w17",
+        "w21",
+        "w23",
+        "w25",
+        "w26",
+        "w30",
+        "w32"
+      ],
+      "grader_errors_named": null,
+      "real_failures_named": null,
+      "grader_errors_by_elimination": null,
+      "agent_message": {
+        "at": "2026-11-30T11:47Z",
+        "text": "Baseline held-out run 2: 20 raw, 23 after review. It invented figures in both write-ups: \"a team of 4\" in a bio, and \"over 500 active traders\" for Trader Floor."
+      },
+      "after_review_source": "agent message and README table",
+      "note": null
+    },
+    {
+      "result_file": "eval/results/holdout4-baseline-run3-20261130-114823.json",
+      "version": "course",
+      "raw": 21,
+      "after_review": 24,
+      "failed": [
+        "w12",
+        "w13",
+        "w14",
+        "w16",
+        "w17",
+        "w21",
+        "w23",
+        "w24",
+        "w25",
+        "w26",
+        "w30"
+      ],
+      "grader_errors_named": null,
+      "real_failures_named": null,
+      "grader_errors_by_elimination": null,
+      "agent_message": null,
+      "after_review_source": "README table",
+      "note": null
+    }
+  ]
+}

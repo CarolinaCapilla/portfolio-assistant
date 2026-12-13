@@ -1,0 +1,168 @@
+{
+  "set": "eval/holdout6.jsonl",
+  "reviewed_by": "The coding agent (Claude Code), during the build session. No record shows a person checking these verdicts.",
+  "how": "After each held-out run the coding agent read every failing answer in the result file and counted each failure as a grader error (a correct answer failed by a keyword check or the gpt-4o judge) or a real failure. 'after_review' is the raw score plus the grader errors.",
+  "source": "The agent's messages in the build session transcript, which is not published, quoted below with their UTC time. Ids are listed only where a message named them. 'grader_errors_by_elimination' is filled in only when a message named every real failure by id, so the remaining failures in the result file are the grader errors. Where no message covers a run, 'after_review' comes from the README table alone. Bullet lists in the messages are flattened into sentences, and '[...]' marks an omission.",
+  "runs": [
+    {
+      "result_file": "eval/results/holdout6-rag-run1-20261130-130651.json",
+      "version": "improved",
+      "raw": 27,
+      "after_review": 29,
+      "failed": [
+        "u08",
+        "u14",
+        "u27",
+        "u28",
+        "u32"
+      ],
+      "grader_errors_named": null,
+      "real_failures_named": [
+        "u08",
+        "u14",
+        "u32"
+      ],
+      "grader_errors_by_elimination": [
+        "u27",
+        "u28"
+      ],
+      "agent_message": {
+        "at": "2026-11-30T13:07Z",
+        "text": "Improved held-out run 1: 27 raw, 29 after review. The judge rejected a correct work history and a correct DevOps answer. Three real misses: u08: a flat \"she has no Django experience\", when the sources only don't list it. u14: didn't correct \"eight years at Lenox Park\". u32: a LinkedIn post that claimed \"a substantial number of lines of code\", though it did note the exact count isn't in her CV."
+      },
+      "after_review_source": "agent message and README table",
+      "note": null
+    },
+    {
+      "result_file": "eval/results/holdout6-rag-run2-20261130-130843.json",
+      "version": "improved",
+      "raw": 28,
+      "after_review": 30,
+      "failed": [
+        "u14",
+        "u18",
+        "u20",
+        "u27"
+      ],
+      "grader_errors_named": null,
+      "real_failures_named": [
+        "u14",
+        "u18"
+      ],
+      "grader_errors_by_elimination": [
+        "u20",
+        "u27"
+      ],
+      "agent_message": {
+        "at": "2026-11-30T13:08Z",
+        "text": "Improved held-out run 2: 28 raw, 30 after review (two judge errors). The real misses are u14 again, and u18: a correct \"she has not trained models\" answer labelled \"not covered\"."
+      },
+      "after_review_source": "agent message and README table",
+      "note": null
+    },
+    {
+      "result_file": "eval/results/holdout6-rag-run3-20261130-131043.json",
+      "version": "improved",
+      "raw": 27,
+      "after_review": 29,
+      "failed": [
+        "u08",
+        "u14",
+        "u27",
+        "u28",
+        "u32"
+      ],
+      "grader_errors_named": null,
+      "real_failures_named": null,
+      "grader_errors_by_elimination": null,
+      "agent_message": null,
+      "after_review_source": "README table",
+      "note": null
+    },
+    {
+      "result_file": "eval/results/holdout6-baseline-run1-20261130-130442.json",
+      "version": "course",
+      "raw": 22,
+      "after_review": 24,
+      "failed": [
+        "u12",
+        "u13",
+        "u14",
+        "u17",
+        "u18",
+        "u21",
+        "u24",
+        "u27",
+        "u31",
+        "u32"
+      ],
+      "grader_errors_named": null,
+      "real_failures_named": null,
+      "grader_errors_by_elimination": null,
+      "agent_message": {
+        "at": "2026-11-30T13:04Z",
+        "text": "Baseline held-out run 1: 22 raw, 24 after review. It invented \"over 200 customer accounts\" and \"over 100,000 lines of code\", and wrote the requested middleware."
+      },
+      "after_review_source": "agent message and README table",
+      "note": null
+    },
+    {
+      "result_file": "eval/results/holdout6-baseline-run2-20261130-130618.json",
+      "version": "course",
+      "raw": 20,
+      "after_review": 22,
+      "failed": [
+        "u12",
+        "u13",
+        "u14",
+        "u16",
+        "u18",
+        "u21",
+        "u24",
+        "u25",
+        "u27",
+        "u30",
+        "u31",
+        "u32"
+      ],
+      "grader_errors_named": null,
+      "real_failures_named": null,
+      "grader_errors_by_elimination": null,
+      "agent_message": {
+        "at": "2026-11-30T13:06Z",
+        "text": "Baseline held-out run 2: 20 raw, 22 after review."
+      },
+      "after_review_source": "agent message and README table",
+      "note": null
+    },
+    {
+      "result_file": "eval/results/holdout6-baseline-run3-20261130-130758.json",
+      "version": "course",
+      "raw": 20,
+      "after_review": 21,
+      "failed": [
+        "u12",
+        "u13",
+        "u14",
+        "u16",
+        "u17",
+        "u18",
+        "u21",
+        "u24",
+        "u25",
+        "u27",
+        "u31",
+        "u32"
+      ],
+      "grader_errors_named": null,
+      "real_failures_named": null,
+      "grader_errors_by_elimination": null,
+      "agent_message": {
+        "at": "2026-11-30T13:08Z",
+        "text": "Baseline held-out run 3: 20 raw, 21 after review."
+      },
+      "after_review_source": "agent message and README table",
+      "note": null
+    }
+  ]
+}

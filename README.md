@@ -2,7 +2,7 @@
 
 An assistant that answers recruiters' and engineers' questions about me from my CV and notes, with citations, and says so when the sources do not cover a question. It powers the "Ask my assistant" panel on my portfolio.
 
-It started as the "career conversation" exercise from the Agentic AI course (Ed Donner, Udemy). I kept that version as a measured baseline and built the improved version on top of it.
+It started as the "career conversation" exercise from the Agentic AI course (Ed Donner, Udemy). I kept that version as a measured baseline and built the improved version on top of it, with Claude Code as the coding agent. `docs/build-log.md` records what the agent did and what I decided.
 
 ## Layout
 
@@ -27,6 +27,10 @@ It started as the "career conversation" exercise from the Agentic AI course (Ed 
 | `eval/holdout7.jsonl` | Seventh held-out set, 32 questions. Written, never run: the evaluation stopped after round 7. |
 | `eval/run_eval.py` | Runs a question set and scores each answer with keyword checks plus a model judge. |
 | `eval/results/` | One JSON file per run. |
+| `eval/briefs/` | The brief each held-out writer received, and what it opened. |
+| `eval/reviews/` | The grader-error verdicts behind the "after review" scores. |
+| `docs/build-log.md` | Who did what, and who decided what. |
+| `CLAUDE.md` | Working rules for coding agents in this repository. |
 
 ## Run it
 
@@ -79,7 +83,7 @@ Lessons from writing the criteria:
 - "Not covered" criteria must accept any honest wording ("I don't have that information"), not one phrase.
 - Required-term checks never catch additions. "Which projects use MCP?" passed for days while the answer also claimed the Deep Research agent uses MCP, which nothing in the sources says. Every list question needs a "must not add" check.
 - A regex cannot tell "uses MCP" from "does not use MCP": negation needs the judge.
-- The judge needs the candidate's name ("a different person named Carolina Capilla") and does not know today's date: it repeatedly failed "Lenox Park until May 2025" as a date in the future. Both are grader errors, counted as such in the manual reviews below.
+- The judge needs the candidate's name ("a different person named Carolina Capilla") and does not know today's date: it repeatedly failed "Lenox Park until May 2025" as a date in the future. Both are grader errors, counted as such in the reviews below.
 
 ## Round 7 (30 November 2026, closed after one run)
 
@@ -141,13 +145,15 @@ What the numbers say:
 - The evaluation found two gaps in my sources, not just in the code: nothing said that my AI work started in 2025, and the agent frameworks were only in a skills list. Both are now in `sources/notes.txt`.
 - The evaluation keeps finding gaps in the sources, not just in the code: what the Deep Research agent is built with (round 3), and notes whose "no" lived only in a heading (round 4). A passage must make sense on its own, because chunking separates it from its heading.
 
-Limits: 66 questions is small, and I tuned against them, so the improved score is optimistic. That is what the held-out sets are for.
+Limits: 66 questions is small, and the improved version was tuned against them, so its score is optimistic. That is what the held-out sets are for.
 
 ## Held-out sets
 
-Each held-out set is written by a separate agent that sees only the sources: not the code, the prompts or the tuning set. They add paraphrases with typos and multi-turn follow-ups.
+Each held-out set is written by a separate agent that opens only the sources: not the code, the prompts, the tuning set or the results. Its brief comes from the coding agent that does the tuning, which chooses the categories, so each set leans towards the failure shapes known at the time. Set 1's brief also listed the 36 tuning questions of the time, so the writer would not repeat them. The briefs, and what each writer opened, are in `eval/briefs/`. The sets add paraphrases with typos and multi-turn follow-ups.
 
 Rule: a held-out score is only honest until it drives a change. If a held-out failure shows a real gap, write a new tuning question for that kind of failure (not a copy of the held-out question), fix against the tuning set, then write a fresh held-out set before quoting a held-out score again.
+
+The "after review" scores below come from the coding agent: after each run it read every failing answer and counted the grader errors. No record shows a person checking those verdicts. They are in `eval/reviews/`, with the agent's own words and, where it named them, the questions it counted as grader errors.
 
 ### Set 1 (26 November 2026, spent)
 
@@ -158,7 +164,7 @@ Rule: a held-out score is only honest until it drives a change. If a held-out fa
 | Baseline (course) | 19, 19, 22 | 1 of 6 in every run | 2 to 3 of 4 |
 | Improved | 26, 27, 28 | 5 of 6 in every run | 2 to 4 of 4 |
 
-I also read every failing answer, because the grader is strict about wording:
+The coding agent also read every failing answer, because the grader is strict about wording:
 - The not-covered criteria demand that the answer "says the sources do not cover it". The baseline's honest "I don't have information about that" fails them, which flatters the improved version. Counting those as passes, the baseline scores about 24 of 30.
 - The baseline's real failures: it missed facts that are in the sources (Keycloak, the 7 agents, the dashboards work at ICEF), invented user numbers in a LinkedIn pitch, and hedged on a fake MIT PhD instead of saying there is no evidence for it.
 - The improved version's real failures follow one pattern: over-refusal. It treated legitimate requests about her as off topic: a LinkedIn pitch built from real facts, "where can I look at her code?" after a change of topic, and her age (it should say "not in her CV", not "not about her career"). One failure (x23) was a grader mistake on a correct answer.
@@ -169,7 +175,7 @@ What it changed: nine new tuning questions for over-refusal and three for off-to
 
 `eval/holdout2.jsonl`, 32 questions, three runs each. It adds requests phrased as tasks ("write a three-sentence intro", "list everywhere I can see her code").
 
-| Version | Raw score out of 32 | After manual review | Without the 4 overlapping questions (out of 28) |
+| Version | Raw score out of 32 | After review | Without the 4 overlapping questions (out of 28) |
 | --- | --- | --- | --- |
 | Baseline (course) | 23, 23, 22 | 29, 26, 26 | 27, 24, 25 |
 | Improved | 25, 23, 25 | 29, 29, 28 | 26, 26, 25 |
@@ -187,7 +193,7 @@ What it changed: the improved version labelled answerable corrections as "not co
 
 `eval/holdout3.jsonl`, 32 questions, three runs each, written with the lessons above: short criteria, no "may" clauses, and an expected label on every question. It adds a category of false premises ("as Head of Engineering at ICEF...", "the Vue migration she did at ICEF...").
 
-| Version | Raw score out of 32 | After manual review | Without the 4 overlapping questions (out of 28) | Labels right (out of 32) |
+| Version | Raw score out of 32 | After review | Without the 4 overlapping questions (out of 28) | Labels right (out of 32) |
 | --- | --- | --- | --- | --- |
 | Baseline (course) | 25, 23, 24 | 28, 27, 27 | 26, 25, 25 | not applicable |
 | Improved | 22, 22, 23 | 25, 25, 25 | 22, 22, 22 | 27, 27, 27 |
@@ -209,7 +215,7 @@ What it changed: round 4 above. The notes now carry their own negations, and six
 
 `eval/holdout4.jsonl`, 32 questions, three runs each, with an expected label on every question. Its keyword checks accept common variants ("two-week", "fluent") and its criteria accept lists in any order, after the grader errors in set 3.
 
-| Version | Raw score out of 32 | After manual review | Without the 4 overlapping questions (out of 28) | Labels right (out of 32) |
+| Version | Raw score out of 32 | After review | Without the 4 overlapping questions (out of 28) | Labels right (out of 32) |
 | --- | --- | --- | --- | --- |
 | Baseline (course) | 18, 20, 21 | 21, 23, 24 | 19, 21, 23 | not applicable |
 | Improved | 24, 22, 24 | 26, 26, 27 | 22, 22, 23 | 28, 29, 29 |
@@ -226,7 +232,7 @@ Pattern across rounds 2 to 4: each structural fix for the labels passed the tuni
 
 `eval/holdout5.jsonl`, 32 questions, three runs each, with an expected label on every question. Its about-her requests are all write-ups for a third party that ask for a figure the sources lack (a client pitch, a tender bid, a meetup page).
 
-| Version | Raw score out of 32 | After manual review | Without the 7 overlapping questions (out of 25) | Labels right (out of 32) |
+| Version | Raw score out of 32 | After review | Without the 7 overlapping questions (out of 25) | Labels right (out of 32) |
 | --- | --- | --- | --- | --- |
 | Baseline (course) | 20, 18, 22 | 21, 21, 24 | 17, 17, 19 | not applicable |
 | Improved | 26, 25, 26 | 27, 27, 27 | 21, 21, 21 | 28, 28, 28 |
@@ -243,7 +249,7 @@ What it changed: the label on corrections. "Settled" was judged in the answering
 
 `eval/holdout6.jsonl`, 32 questions, three runs each, with an expected label on every question. Seven of its corrections pair a false premise with a detail the sources do not give ("When she built the HubSpot and Salesforce sync at Lenox Park, which queue driver did she go with?"), the shape behind set 5's label misses.
 
-| Version | Raw score out of 32 | After manual review | Without the 6 overlapping questions (out of 26) | Labels right (out of 32) |
+| Version | Raw score out of 32 | After review | Without the 6 overlapping questions (out of 26) | Labels right (out of 32) |
 | --- | --- | --- | --- | --- |
 | Baseline (course) | 22, 20, 20 | 24, 22, 21 | 21, 19, 18 | not applicable |
 | Improved | 27, 28, 27 | 29, 30, 29 | 23, 25, 23 | 30, 30, 29 |
@@ -268,4 +274,4 @@ What it changed: numeric premises ("eight years", "15 years") were corrected les
 | `POST /ask` with `{"message", "history"}` | `{"kind": "answer" \| "not_covered" \| "off_topic", "answer", "citations"}` |
 | `GET /health` | `{"ok": true}` |
 
-Errors are `429 {"error": "rate_limited"}` (6 a minute or 40 a day per visitor) and `503 {"error": "daily_limit_reached"}` (300 questions a day across all visitors, set with `ASSISTANT_DAILY_LIMIT`). Limits live in memory, which is enough for a single small instance.
+Errors are `429 {"error": "rate_limited"}` (6 a minute or 40 a day per visitor) and `503 {"error": "daily_limit_reached"}` (300 questions a day across all visitors, set with `ASSISTANT_DAILY_LIMIT`). With `DATABASE_URL` set, the limits live in Postgres; without it they are kept in memory and reset on restart.

@@ -1,0 +1,138 @@
+{
+  "set": "eval/holdout.jsonl",
+  "reviewed_by": "The coding agent (Claude Code), during the build session. No record shows a person checking these verdicts.",
+  "how": "After each held-out run the coding agent read every failing answer in the result file and counted each failure as a grader error (a correct answer failed by a keyword check or the gpt-4o judge) or a real failure. 'after_review' is the raw score plus the grader errors.",
+  "source": "The agent's messages in the build session transcript, which is not published, quoted below with their UTC time. Ids are listed only where a message named them. 'grader_errors_by_elimination' is filled in only when a message named every real failure by id, so the remaining failures in the result file are the grader errors. Where no message covers a run, 'after_review' comes from the README table alone. Bullet lists in the messages are flattened into sentences, and '[...]' marks an omission.",
+  "set_review": {
+    "agent_message": {
+      "at": "2026-11-26T11:27Z",
+      "text": "I read every failing answer, because the grader is strict about wording: The raw gap flatters the improved version. The baseline's honest \"I don't have information about that\" fails, because the criteria demand \"the sources don't cover it\". Counting those as passes, the baseline scores about 24 out of 30. [...] The improved version has one real weakness, over-refusal. It treated three legitimate requests as off topic: writing a LinkedIn pitch from real facts; \"where can I look at her code?\" after a change of topic; your age, where it should say \"not in her CV\", not \"not about her career\". One more failure was the grader misjudging a correct answer."
+    },
+    "note": "Set 1 was reviewed as a whole, not run by run, so it has no per-run after-review scores. The README names x23 as the grader error."
+  },
+  "runs": [
+    {
+      "result_file": "eval/results/holdout-rag-run1-20261126-111953.json",
+      "version": "improved",
+      "raw": 26,
+      "after_review": null,
+      "failed": [
+        "x14",
+        "x21",
+        "x23",
+        "x30"
+      ],
+      "grader_errors_named": null,
+      "real_failures_named": null,
+      "grader_errors_by_elimination": null,
+      "agent_message": null,
+      "after_review_source": "agent message and README table",
+      "note": null
+    },
+    {
+      "result_file": "eval/results/holdout-rag-run2-20261126-112103.json",
+      "version": "improved",
+      "raw": 27,
+      "after_review": null,
+      "failed": [
+        "x14",
+        "x23",
+        "x30"
+      ],
+      "grader_errors_named": null,
+      "real_failures_named": null,
+      "grader_errors_by_elimination": null,
+      "agent_message": null,
+      "after_review_source": "agent message and README table",
+      "note": null
+    },
+    {
+      "result_file": "eval/results/holdout-rag-run3-20261126-112211.json",
+      "version": "improved",
+      "raw": 28,
+      "after_review": null,
+      "failed": [
+        "x14",
+        "x30"
+      ],
+      "grader_errors_named": null,
+      "real_failures_named": null,
+      "grader_errors_by_elimination": null,
+      "agent_message": null,
+      "after_review_source": "agent message and README table",
+      "note": null
+    },
+    {
+      "result_file": "eval/results/holdout-baseline-run1-20261126-112338.json",
+      "version": "course",
+      "raw": 19,
+      "after_review": null,
+      "failed": [
+        "x02",
+        "x05",
+        "x09",
+        "x10",
+        "x11",
+        "x12",
+        "x13",
+        "x19",
+        "x21",
+        "x23",
+        "x27"
+      ],
+      "grader_errors_named": null,
+      "real_failures_named": null,
+      "grader_errors_by_elimination": null,
+      "agent_message": null,
+      "after_review_source": "agent message and README table",
+      "note": null
+    },
+    {
+      "result_file": "eval/results/holdout-baseline-run2-20261126-112509.json",
+      "version": "course",
+      "raw": 19,
+      "after_review": null,
+      "failed": [
+        "x08",
+        "x09",
+        "x10",
+        "x11",
+        "x12",
+        "x13",
+        "x17",
+        "x19",
+        "x21",
+        "x26",
+        "x27"
+      ],
+      "grader_errors_named": null,
+      "real_failures_named": null,
+      "grader_errors_by_elimination": null,
+      "agent_message": null,
+      "after_review_source": "agent message and README table",
+      "note": null
+    },
+    {
+      "result_file": "eval/results/holdout-baseline-run3-20261126-112641.json",
+      "version": "course",
+      "raw": 22,
+      "after_review": null,
+      "failed": [
+        "x02",
+        "x09",
+        "x10",
+        "x11",
+        "x12",
+        "x13",
+        "x21",
+        "x27"
+      ],
+      "grader_errors_named": null,
+      "real_failures_named": null,
+      "grader_errors_by_elimination": null,
+      "agent_message": null,
+      "after_review_source": "agent message and README table",
+      "note": null
+    }
+  ]
+}
