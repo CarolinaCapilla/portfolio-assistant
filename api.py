@@ -9,17 +9,22 @@ Contract (the Nuxt panel depends on it, change both together):
         503      {"error": "daily_limit_reached"}
     GET /health  {"ok": true}
 
-With DATABASE_URL set (Neon on Vercel), the limits and the log of unanswered questions live
-in Postgres, because each request may run in a different instance. Without it (local runs),
-limits are kept in memory and reset on restart.
+With DATABASE_URL set (Neon on Vercel), the limits, the log of unanswered questions and every
+question asked (table assistant_questions) live in Postgres, because each request may run in a
+different instance. Without it (local runs), limits are kept in memory and reset on restart,
+and questions go to data/questions.jsonl.
 """
 
+import json
 import os
+import sys
 import threading
 import time
 from collections import defaultdict, deque
-from datetime import date
+from datetime import date, datetime, timezone
+from pathlib import Path
 from typing import Literal
+from urllib.parse import unquote
 
 from dotenv import load_dotenv
 from fastapi import FastAPI, Request
@@ -39,6 +44,7 @@ ALLOWED_ORIGINS = os.getenv(
     "ALLOWED_ORIGINS",
     "http://127.0.0.1:3000,http://localhost:3000,https://carolina-capilla-dev-portfolio.vercel.app",
 ).split(",")
+QUESTIONS_FILE = Path(__file__).parent / "data" / "questions.jsonl"  # local runs only; data/ is gitignored
 
 
 class Turn(BaseModel):
@@ -111,12 +117,35 @@ def health() -> dict:
 
 @app.post("/ask", response_model=AskResponse)
 def ask(body: AskRequest, request: Request):
-    # Behind a proxy the first X-Forwarded-For entry is the visitor. Only used for counting; the database
-    # keeps a keyed hash of it for two days, never the address itself.
+    # Behind a proxy the first X-Forwarded-For entry is the visitor. The database only ever keeps a
+    # keyed hash of it: for two days for the limits, and with each saved question.
     forwarded = request.headers.get("x-forwarded-for", "")
     visitor = forwarded.split(",")[0].strip() or (request.client.host if request.client else "unknown")
     error = limits.check(visitor)
     if error:
         return JSONResponse({"error": error}, status_code=429 if error == "rate_limited" else 503)
     result = assistant.ask(body.message, [t.model_dump() for t in body.history])
+    save_question(visitor, request, body.message, result.kind, result.answer)
     return AskResponse(kind=result.kind, answer=result.answer, citations=result.citations)
+
+
+def save_question(visitor: str, request: Request, question: str, kind: str, answer: str) -> None:
+    """Keeps every question with the hashed visitor and Vercel's rough location. Never costs the answer."""
+    entry = {
+        "visitor": storage.visitor_id(visitor),
+        # Vercel sets these from the IP address; the city arrives URL-encoded. Absent in local runs.
+        "country": request.headers.get("x-vercel-ip-country"),
+        "city": unquote(request.headers.get("x-vercel-ip-city", "")) or None,
+        "question": question,
+        "kind": kind,
+        "answer": answer,
+    }
+    try:
+        if storage.enabled():
+            storage.save_question(entry)
+        else:
+            QUESTIONS_FILE.parent.mkdir(exist_ok=True)
+            with QUESTIONS_FILE.open("a", encoding="utf-8") as f:
+                f.write(json.dumps({"at": datetime.now(timezone.utc).isoformat(), **entry}) + "\n")
+    except Exception as error:  # noqa: BLE001
+        print(f"Could not save the question: {error}", file=sys.stderr)

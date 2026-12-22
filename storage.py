@@ -1,4 +1,4 @@
-"""Postgres (Neon) storage for the API's rate limits and its log of unanswered questions.
+"""Postgres (Neon) storage for the API's rate limits, its log of unanswered questions and every question asked.
 
 Used when DATABASE_URL is set, as on Vercel: each request may run in a different instance,
 so limits kept in memory would not hold. Without DATABASE_URL (local runs) the API keeps its
@@ -28,6 +28,16 @@ SCHEMA = [
         id bigserial PRIMARY KEY,
         kind text NOT NULL,
         payload jsonb NOT NULL,
+        created_at timestamptz NOT NULL DEFAULT now()
+    )""",
+    """CREATE TABLE IF NOT EXISTS assistant_questions (
+        id bigserial PRIMARY KEY,
+        visitor text NOT NULL,
+        country text,
+        city text,
+        question text NOT NULL,
+        kind text NOT NULL,
+        answer text NOT NULL,
         created_at timestamptz NOT NULL DEFAULT now()
     )""",
 ]
@@ -83,3 +93,13 @@ def check_and_count(visitor: str, daily_limit: int, per_minute: int, per_visitor
 def log(kind: str, payload: dict) -> None:
     with _connect() as conn:
         conn.execute("INSERT INTO assistant_log (kind, payload) VALUES (%s, %s)", (kind, Jsonb(payload)))
+
+
+def save_question(entry: dict) -> None:
+    """One row per answered question. Kept until deleted by hand, unlike assistant_requests."""
+    with _connect() as conn:
+        conn.execute(
+            """INSERT INTO assistant_questions (visitor, country, city, question, kind, answer)
+               VALUES (%(visitor)s, %(country)s, %(city)s, %(question)s, %(kind)s, %(answer)s)""",
+            entry,
+        )
