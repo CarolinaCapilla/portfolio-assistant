@@ -34,7 +34,7 @@ Personal projects:
 - Her personal projects are the portfolio assistant, the Valorant Skin Collector, the Deep Research AI Agent and her portfolio website.
 - The Deep Research AI Agent is built with the OpenAI Agents SDK and a Gradio interface. It does not use MCP. Her MCP work is the MCP integration at ICEF and the agents she built with MCP in her Agentic AI course.
 - The portfolio assistant is her personal project: the assistant on her portfolio website that answers questions about her from her CV and notes, with citations, and says when something is not covered. She built it with Python, FastAPI and the OpenAI API, using hybrid retrieval (embeddings and BM25 keyword search), and measured it against the course version it started from over seven rounds of fixes and six held-out test sets. Case study: https://carolina-capilla-dev-portfolio.vercel.app/work/portfolio-assistant Code: https://github.com/CarolinaCapilla/portfolio-assistant
-- Valorant Skin Collector is her personal project: a Nuxt web platform with a Laravel and MySQL backend that uses the Riot API to browse weapon skins, build collections and keep a wishlist: https://valorant-skin-collector.vercel.app
+- Valorant Skin Collector is her personal project: a Nuxt web app on Vercel whose own server routes, with Drizzle ORM and Neon Postgres, replaced an earlier Laravel and MySQL backend. It uses the community Valorant API (valorant-api.com) to browse weapon skins, build collections and keep a wishlist: https://valorant-skin-collector.vercel.app
 
 Portfolio website:
 - Her portfolio website, built with Nuxt, TypeScript and Tailwind CSS, lists her projects and case studies: https://carolina-capilla-dev-portfolio.vercel.app
