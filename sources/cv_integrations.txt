@@ -1,38 +1,42 @@
 CAROLINA CAPILLA
-Integration and Automation Engineer | APIs, CRM integrations, webhooks, AI workflows (Laravel, PHP, Python)
-carolina.capilla@gmail.com | linkedin.com/in/carolina-capilla | github.com/CarolinaCapilla
-Madrid, Spain (Remote, Hybrid, or On-site)
+Full-Stack Developer | Vue/Nuxt and PHP/Laravel, Python | Integrations | Fully bilingual Spanish and English
+carolina.capilla@gmail.com | linkedin.com/in/carolina-capilla | github.com/CarolinaCapilla | Madrid, Spain (remote or hybrid)
 PROFESSIONAL SUMMARY
-Software engineer with 5+ years building production Laravel and PHP systems, specialised in API integrations. At ICEF, built on my own a CRM integration service for HubSpot and Salesforce: field mapping, preview before the first sync, rate-limit handling, failure alerts and 200+ automated tests. Delivered in two weeks and verified against live accounts. Also worked on the Model Context Protocol (MCP) integration that connects customers' AI assistants to the platform, and maintain its GitHub Actions delivery pipeline with Slack alerting. Comfortable debugging integrations from logs and API calls, and explaining the cause to non-technical colleagues. Daily user of Claude Code and AI coding assistants.
+Full-stack developer with 5+ years building production web applications, from the database right through to the screen. Most of my work has been in PHP and Laravel with Vue on the front end, including APIs that connect one system to another. I care about the less glamorous parts too: tests, clear error messages and finding the real cause of a bug before fixing it. I also build with Python and AI tools. Fully bilingual: Spanish is my native language, and I lived and worked in London for 10 years, always in English.
 SKILLS
-Integrations and APIs: REST APIs, HubSpot API, Salesforce API (Metadata API, SOQL), signed webhooks, OAuth 2.0, Keycloak SSO, rate-limit handling, field mapping, partner APIs, Vimeo API, AWS SES, CSV and Office file imports
-Backend: PHP, Laravel, Python, queues, scheduled jobs, data migrations and backfills, caching and query optimisation
-Databases: SQL, MySQL, PostgreSQL
-AI and automation: Model Context Protocol (MCP) servers and clients, OpenAI and Anthropic APIs, Claude Code (skills, subagents, hooks), agent frameworks (CrewAI, LangGraph, AutoGen), knowledge graphs, retrieval-augmented generation (RAG)
-Delivery and quality: GitHub Actions, CI/CD, Docker, Git, Pest, PHPStan, Rector, Playwright, deployment runbooks and rollback, Slack alerting
-Frontend: Vue 3, Nuxt 3, TypeScript, Tailwind CSS
+Frontend: Vue 3, Nuxt, Pinia, JavaScript, TypeScript, Tailwind CSS, Vuetify
+Backend: PHP, Laravel, Python (FastAPI), REST APIs, third-party integrations, OAuth 2.0, webhooks, MySQL, PostgreSQL
+Architecture and design: software architecture, system design, scalability, Clean Architecture, SOLID, object-oriented design, refactoring
+Quality and delivery: TDD, Pest, PHPStan, Vitest, Playwright, code reviews, Git and GitHub, GitHub Actions (CI/CD), Docker, basic Linux, agile teams (Jira, Asana, Slack)
+AI tools: Claude Code (skills, subagents, hooks), Model Context Protocol (MCP), Hermes Agent (personal use), LLM integrations
 PROFESSIONAL EXPERIENCE
 Full-Stack Developer, Integrations and AI
 ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026
-• Built from scratch, on my own, an integration service that syncs customer training data with their CRM systems (HubSpot and Salesforce): secure customer sign-in, field mapping, a preview before the first sync, automatic rate-limit handling, failure alerts and 200+ automated tests. Delivered in two weeks and verified against live accounts.
-• Worked on the MCP integration that lets customers connect their own AI assistants (ChatGPT, Claude) to the platform with consent and limited access, with safeguards that stop assistants overwriting work a person edited.
-• Fixed customer data syncing with Salesforce and standardised how learner progress is calculated across all dashboards and reports.
-• Worked on the per-company knowledge graph behind the platform's AI assistant, so answers are grounded in real customer records, and on AI content features that keep generated content tied to its sources with human review.
-• Improved the GitHub Actions delivery pipeline: linting, static analysis, tests, a gate that checks changed code is covered by reviewed tests, staging checks and weekly regression runs. Wrote the deployment runbook with rollback steps and added Slack alerts for critical failures.
-• Designed an AI-assisted development workflow where 7 specialised agents plan, review, build and test each ticket, with human approval at key steps.
+• Worked on both sides of the platform: Vue 3 and Nuxt screens and the Laravel API behind them, with Pest, Vitest and Playwright tests.
+• Designed and built from scratch, on my own, a Laravel service that syncs customer training data with HubSpot and Salesforce, with OAuth 2.0 sign-in, a partner API, signed webhooks, failure alerts and 200+ automated tests.
+• Designed it as a separate service with its own database, to isolate CRM tokens and failures from the platform and let other CRMs plug in; rate-limited runs pause and resume without writing a record twice.
+• Refactored analytics reporting queries in the platform's Laravel API, consolidating six filter and sort classes into two behind characterisation tests.
+• Removed duplicated export logic from six controllers by extracting a shared, unit-tested component.
+• Redesigned team-based access control for linked institutions, removing obsolete endpoints and code and avoiding N+1 queries.
+• Maintained and extended the GitHub Actions pipeline: linting, static analysis, tests, a gate that checks changed code is covered by reviewed tests, staging checks and weekly regression runs. Maintained the staging, production and demo deploy workflows and wrote the deployment runbook with rollback steps.
+• Worked on the MCP integration that lets customers connect their own AI assistants (ChatGPT, Claude) to the platform with consent and limited access.
 
 Full-Stack Developer
 Lenox Park Solutions Inc (USA) | Remote | 04/2021 - 05/2025
-• Built and maintained production web applications with Laravel 10 and Vue 3 for diverse clients.
-• Designed and optimised REST APIs and MySQL databases for data-driven features and reporting dashboards, using caching and query optimisation.
-• Led the migration of a legacy Vue 2 application to Vue 3, improving performance by 40%.
-• Worked in agile teams with Jira, Asana and Slack.
+• Built and maintained multiple production web applications with Laravel 10 and Vue 3 (Composition API) for diverse clients, working on the backend and the frontend, from requirements to deployment.
+• Led the migration of a legacy Vue 2 application to Vue 3, improving performance by 40%, and reduced bundle size and time to interactive with lazy loading, code splitting and tree-shaking.
+• Built and optimised REST APIs and MySQL databases for data-driven features and reporting dashboards, with caching and query optimisation.
+• Worked with product, design and QA in agile teams.
 PROJECTS
-Deep Research AI Agent | Agent that researches a topic, reads sources with OpenAI and produces summaries or email notes through a Gradio interface. https://github.com/CarolinaCapilla/deep-research
+Portfolio Assistant | Python, FastAPI, OpenAI API, RAG (BM25 and embeddings), LLM evaluation | github.com/CarolinaCapilla/portfolio-assistant
+Answers questions about my CV with citations; evaluated across seven rounds of fixes and six held-out test sets. Built with Claude Code as the coding agent; I directed it and evaluated the results.
+Personal Dev Portfolio | Nuxt, TypeScript and Tailwind, with light and dark themes | carolina-capilla-dev-portfolio.vercel.app
 EDUCATION AND TRAINING
+Cybersecurity (in progress) | Cisco Networking Academy and TryHackMe | 2026
+
 Agentic AI Engineering Course | Udemy | 06/2025 - 08/2025
 Agentic AI with Python and LLMs from OpenAI, Anthropic, Google and Grok. Built agents with the OpenAI Agents SDK, CrewAI, LangGraph, AutoGen and MCP.
 Full-Stack Web Development Bootcamp | Le Wagon | London, UK | 04/2020 - 09/2020
 Ruby on Rails, JavaScript ES6, PostgreSQL, object-oriented programming, MVC architecture, Git and GitHub.
 LANGUAGES
-Spanish (Native) | English (Bilingual, 10 years of international experience)
+Spanish (Native) | English (Fully bilingual: lived and worked in London, UK for 10 years, always in English)
