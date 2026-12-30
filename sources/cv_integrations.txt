@@ -24,7 +24,7 @@ ICEF | Train Your Agents (TYA) platform | Remote | 12/2025 - 12/2026
 Full-Stack Developer
 Lenox Park Solutions Inc (USA) | Remote | 04/2021 - 05/2025
 • Built and maintained multiple production web applications with Laravel 10 and Vue 3 (Composition API) for diverse clients, working on the backend and the frontend, from requirements to deployment.
-• Led the migration of a legacy Vue 2 application to Vue 3, improving performance by 40%, and reduced bundle size and time to interactive with lazy loading, code splitting and tree-shaking.
+• Led the migration of a legacy Vue 2 application to Vue 3 and reduced bundle size and time to interactive with lazy loading, code splitting and tree-shaking.
 • Built and optimised REST APIs and MySQL databases for data-driven features and reporting dashboards, with caching and query optimisation.
 • Worked with product, design and QA in agile teams.
 PROJECTS
