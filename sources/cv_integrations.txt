@@ -5,9 +5,9 @@ PROFESSIONAL SUMMARY
 Full-stack developer with 5+ years building production web applications, from the database right through to the screen. Most of my work has been in PHP and Laravel with Vue on the front end, including APIs that connect one system to another. I care about the less glamorous parts too: tests, clear error messages and finding the real cause of a bug before fixing it. I also build with Python and AI tools. Fully bilingual: Spanish is my native language, and I lived and worked in London for 10 years, always in English.
 SKILLS
 Frontend: Vue 3, Nuxt, Pinia, JavaScript, TypeScript, Tailwind CSS, Vuetify
-Backend: PHP, Laravel, Python (FastAPI), REST APIs, third-party integrations, OAuth 2.0, webhooks, MySQL, PostgreSQL
+Backend: PHP, Laravel, Python (FastAPI), REST APIs, third-party integrations, OAuth 2.0, webhooks, MySQL, PostgreSQL, Redis
 Architecture and design: software architecture, system design, scalability, Clean Architecture, SOLID, object-oriented design, refactoring
-Quality and delivery: TDD, Pest, PHPStan, Vitest, Playwright, code reviews, Git and GitHub, GitHub Actions (CI/CD), Docker, basic Linux, agile teams (Jira, Asana, Slack)
+Quality and delivery: TDD, Pest, PHPStan, Vitest, Playwright, code reviews, Git, GitHub, GitLab, GitHub Actions (CI/CD), Docker, basic Linux, agile teams (Jira, Asana, Slack)
 AI tools: Claude Code (skills, subagents, hooks), Model Context Protocol (MCP), Hermes Agent (personal use), LLM integrations
 PROFESSIONAL EXPERIENCE
 Full-Stack Developer, Integrations and AI
@@ -25,8 +25,8 @@ Full-Stack Developer
 Lenox Park Solutions Inc (USA) | Remote | 04/2021 - 05/2025
 • Built and maintained multiple production web applications with Laravel 10 and Vue 3 (Composition API) for diverse clients, working on the backend and the frontend, from requirements to deployment.
 • Led the migration of a legacy Vue 2 application to Vue 3 and reduced bundle size and time to interactive with lazy loading, code splitting and tree-shaking.
-• Built and optimised REST APIs and MySQL databases for data-driven features and reporting dashboards, with caching and query optimisation.
-• Worked with product, design and QA in agile teams.
+• Built and optimised REST APIs and MySQL databases for data-driven features and reporting dashboards, with query optimisation and Redis for cache, queues and sessions.
+• Worked with product, design and QA in agile teams, with merge requests and code reviews in GitLab.
 PROJECTS
 Portfolio Assistant | Python, FastAPI, OpenAI API, RAG (BM25 and embeddings), LLM evaluation | github.com/CarolinaCapilla/portfolio-assistant
 Answers questions about my CV with citations; evaluated across seven rounds of fixes and six held-out test sets. Built with Claude Code as the coding agent; I directed it and evaluated the results.

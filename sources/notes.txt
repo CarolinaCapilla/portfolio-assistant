@@ -17,6 +17,8 @@ More skills:
 - Agentic engineering skills: multi-agent orchestration, subagent pipelines, human-in-the-loop workflows, context and memory management, prompt engineering and grounded generation.
 - What she has built with MCP: in her Agentic AI course, agents that use MCP, built on her own as course work, not at ICEF; at ICEF, her parts of the team's MCP integration, such as AI assistants that create draft trainings and safeguards against overwriting a person's edits.
 - Further backend and testing skills: authorisation and permissions, and test-driven development.
+- At Lenox Park she used Redis for cache, queues and sessions.
+- At Lenox Park she used GitLab for merge requests, merging code and code reviews. She has not worked with GitLab CI/CD pipelines; her CI/CD experience is with GitHub Actions at ICEF.
 - Frontend skills: Vue 3 (Composition API), Nuxt 3, Inertia, Pinia, TypeScript, JavaScript, Tailwind CSS, HTML5, CSS and accessibility (WCAG 2.2 AA, axe-core). At Lenox Park she also reduced initial bundle size with lazy loading, code splitting and tree-shaking.
 
 Experience in years:
