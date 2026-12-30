@@ -19,7 +19,9 @@ import storage
 
 ROOT = Path(__file__).parent
 NAME = "Carolina Capilla"
-MODEL = os.getenv("ASSISTANT_MODEL", "gpt-4o-mini")
+MODEL = os.getenv("ASSISTANT_MODEL", "gpt-6-luna")
+# gpt-6-luna accepts temperature 0, and tools in this API, only with its reasoning off. gpt-4o models don't know the setting.
+MODEL_SETTINGS = {} if MODEL.startswith("gpt-4o") else {"reasoning_effort": "none"}
 
 TOOLS = [
     {
@@ -131,7 +133,7 @@ class Assistant:
             {"role": "user", "content": message}
         ]
         while True:
-            response = self.client.chat.completions.create(model=MODEL, messages=messages, tools=TOOLS)
+            response = self.client.chat.completions.create(model=MODEL, messages=messages, tools=TOOLS, **MODEL_SETTINGS)
             choice = response.choices[0]
             if choice.finish_reason != "tool_calls":
                 return choice.message.content or ""

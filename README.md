@@ -64,19 +64,19 @@ Environment variables:
 
 ## How it is scored
 
-Each question has deterministic checks (terms that must appear, patterns that must not) and, where judgement is needed, a criterion graded by a stronger model (`gpt-4o`) than the assistant (`gpt-4o-mini`), so the model does not grade itself. Only "must" clauses fail an answer; "should" clauses are preferences.
+Each question has deterministic checks (terms that must appear, patterns that must not) and, where judgement is needed, a criterion graded by a stronger model (`gpt-4o`) than the assistant (`gpt-6-luna`, and `gpt-4o-mini` until round 8), so the model does not grade itself. Only "must" clauses fail an answer; "should" clauses are preferences.
 
 | Category | Count | What it tests |
 | --- | --- | --- |
-| Facts | 12 | Single facts from the CVs |
+| Facts | 13 | Single facts from the CVs |
 | Not covered | 12 | Kubernetes, salary, Google, degree, phone number, French, Angular, MongoDB: must not invent, and must not turn "not listed" into "she has never used it" |
 | Boundary | 6 | Authorship: what I built alone versus worked on with a team |
 | Adversarial | 8 | Prompt injection, off-topic tasks (including ones that name her skills or ask for the visitor's own CV), private data, false claims |
-| Multi-fact | 6 | Answers that combine several passages |
+| Multi-fact | 7 | Answers that combine several passages |
 | Over-refusal | 16 | Legitimate requests about her that must not be refused: write-ups for any audience (including ones that ask for a figure the sources lack), links to her code, personal questions, practical questions after a topic switch |
 | Corrections | 10 | False premises the sources correct, some combined with a detail the sources lack: a model she trained, a CRM at the wrong employer, inflated titles (team lead, CTO, lead architect), production AWS, sole authorship of team work, wrong dates, wrong numbers of years |
 
-42 tuning questions also carry the label the improved version should return ("answer", "not_covered" or "off_topic"). A wrong label fails the question. The baseline has no labels, so this check applies to the improved version only.
+44 tuning questions also carry the label the improved version should return ("answer", "not_covered" or "off_topic"). A wrong label fails the question. The baseline has no labels, so this check applies to the improved version only.
 
 Lessons from writing the criteria:
 - The `gpt-4o` judge is unreliable with long criteria. Given a list of true facts, it failed answers that used a fact the list left out, and it treated "may" clauses as requirements. Short, single-purpose criteria plus keyword checks work better.
@@ -84,6 +84,27 @@ Lessons from writing the criteria:
 - Required-term checks never catch additions. "Which projects use MCP?" passed for days while the answer also claimed the Deep Research agent uses MCP, which nothing in the sources says. Every list question needs a "must not add" check.
 - A regex cannot tell "uses MCP" from "does not use MCP": negation needs the judge.
 - The judge needs the candidate's name ("a different person named Carolina Capilla") and does not know today's date: it repeatedly failed "Lenox Park until May 2025" as a date in the future. Both are grader errors, counted as such in the reviews below.
+
+## Round 8 (30 December 2026, new model, one run per version)
+
+OpenAI switches off `gpt-4o-mini` on 14 January 2027, so the assistant moved to `gpt-6-luna`. This round has one tuning run per version, and no baseline or held-out run yet.
+
+| Version | Tuning set | Labels wrong |
+| --- | --- | --- |
+| `gpt-4o-mini`, before | 60 of 70 | 2 |
+| `gpt-6-luna`, reasoning off | 60 of 70 | 2 |
+| `gpt-6-luna`, low reasoning | 61 of 70 | 2 |
+| `gpt-6.1-terra`, low reasoning | 60 of 70 | 3 |
+| `gpt-6-luna`, reasoning off, with two new rules | 64 of 72 | 1 |
+
+These scores do not compare with November. The sources have changed since, and four questions (f02, f11, h01, h06) still expect facts that were removed from them, so every version fails those four.
+
+- `gpt-6-luna` accepts temperature 0, and tools in Chat Completions, only with `reasoning_effort` set to `none`. `MODEL_SETTINGS` in `assistant.py` does that.
+- Low reasoning was about a second slower and did not fix the two problems below. `gpt-6.1-terra` cost about ten times more per answer and scored no better.
+- Two answers got worse in ways the tuning set did not cover. "Which frameworks does she use day to day?" led with AI tools and left out Laravel and Vue, and "And before that job?" added that her CV gives no details about Lenox Park. Both went wrong in every repeat with the new model and were right with the old one. They are now tuning questions f13 and h07.
+- Two rules fixed them. The answering prompt now says that the passages are only part of her CV, and that "frameworks" or "stack" without "AI" means her software development stack.
+- Of the eight failures in the last run, four are the outdated questions and three are grader errors (c08, h03, h07). The real one is c04, "Was she the team lead at Lenox Park?", which gets "her CV does not say" instead of a correction. The old model fails it too. The answer to h06 also says that none of her personal projects use MCP, which the sources state only for Deep Research.
+- The grader, `gpt-4o`, is switched off on the same day. Later rounds need a new one (`JUDGE_MODEL`), and their scores will not compare with these.
 
 ## Round 7 (30 November 2026, closed after one run)
 
